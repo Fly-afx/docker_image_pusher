@@ -15,4 +15,5 @@ postgres:16
 mongo:6.0.18
 mongo:4.2
 redis/redis-stack:7.4.0-v7
-jenkins/jenkins:lts-jdk21
+bitnami/kafka:3.6.2
+bitnami/kafka:latest
