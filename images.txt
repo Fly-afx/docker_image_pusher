@@ -17,3 +17,4 @@ mongo:4.2
 redis/redis-stack:7.4.0-v7
 bitnami/kafka:3.6.2
 bitnami/kafka:latest
+
