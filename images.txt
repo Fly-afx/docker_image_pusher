@@ -15,6 +15,5 @@
 #mongo:6.0.18
 #mongo:4.2
 #redis/redis-stack:7.4.0-v7
-bitnami/kafka:latest
 jenkins/jenkins:lts-jdk21
 
