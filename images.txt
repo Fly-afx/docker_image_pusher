@@ -17,5 +17,7 @@
 #redis/redis-stack:7.4.0-v7
 #jenkins/jenkins:lts-jdk21
 #jenkins/jenkins:2.346.1
-eclipse-temurin:8-jdk-alpine
+#eclipse-temurin:8-jdk-alpine
+node:24.15.0-bookworm-slim
+openjdk:8-jdk-alpine
 
