@@ -18,4 +18,5 @@
 #jenkins/jenkins:lts-jdk21
 #jenkins/jenkins:2.346.1
 #eclipse-temurin:8-jdk-alpine
-node:24.15.0-bookworm-slim
+#node:24.15.0-bookworm-slim
+nginx:alpine
